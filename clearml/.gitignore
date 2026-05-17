@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.pid
+*.pid.lock
+nohup.out
+
+# Data archives
+*.zip
+*.tar.gz
+
+# ClearML local cache
+~/.clearml/
+
+# Secrets
+clearml.conf
